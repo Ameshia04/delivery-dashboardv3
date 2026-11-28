@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T17:27:29.681Z",
+  "generatedAt": "2026-11-28T23:31:40.547Z",
   "windowDays": 56,
   "groupingNote": "Metrics are grouped by real Jira project (no Pod/DM field exists yet). Update PROJECTS + grouping in fetch-jira-data.js once Pods/DMs are tracked in Jira.",
   "projects": [
@@ -9,10 +9,6 @@
       "focusIntegrityActiveEpics": 0,
       "focusIntegrityTotalEpics": 0,
       "focusIntegrityHistory": [
-        {
-          "recordedAt": "2026-10-03T20:55:06.634Z",
-          "activeEpics": 0
-        },
         {
           "recordedAt": "2026-10-03T23:42:28.729Z",
           "activeEpics": 0
@@ -760,6 +756,10 @@
         {
           "recordedAt": "2026-11-28T17:27:22.581Z",
           "activeEpics": 0
+        },
+        {
+          "recordedAt": "2026-11-28T23:31:31.811Z",
+          "activeEpics": 0
         }
       ],
       "focusIntegrityWeekly": [
@@ -826,8 +826,8 @@
       "weekly": [
         {
           "label": "Oct 3–Oct 10",
-          "weekStart": "2026-10-03T17:27:22.581Z",
-          "weekEnd": "2026-10-10T17:27:22.581Z",
+          "weekStart": "2026-10-03T23:31:31.811Z",
+          "weekEnd": "2026-10-10T23:31:31.811Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -839,8 +839,8 @@
         },
         {
           "label": "Oct 10–Oct 17",
-          "weekStart": "2026-10-10T17:27:22.581Z",
-          "weekEnd": "2026-10-17T17:27:22.581Z",
+          "weekStart": "2026-10-10T23:31:31.811Z",
+          "weekEnd": "2026-10-17T23:31:31.811Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -852,8 +852,8 @@
         },
         {
           "label": "Oct 17–Oct 24",
-          "weekStart": "2026-10-17T17:27:22.581Z",
-          "weekEnd": "2026-10-24T17:27:22.581Z",
+          "weekStart": "2026-10-17T23:31:31.811Z",
+          "weekEnd": "2026-10-24T23:31:31.811Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -865,8 +865,8 @@
         },
         {
           "label": "Oct 24–Oct 31",
-          "weekStart": "2026-10-24T17:27:22.581Z",
-          "weekEnd": "2026-10-31T17:27:22.581Z",
+          "weekStart": "2026-10-24T23:31:31.811Z",
+          "weekEnd": "2026-10-31T23:31:31.811Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -878,8 +878,8 @@
         },
         {
           "label": "Oct 31–Nov 7",
-          "weekStart": "2026-10-31T17:27:22.581Z",
-          "weekEnd": "2026-11-07T17:27:22.581Z",
+          "weekStart": "2026-10-31T23:31:31.811Z",
+          "weekEnd": "2026-11-07T23:31:31.811Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -891,8 +891,8 @@
         },
         {
           "label": "Nov 7–Nov 14",
-          "weekStart": "2026-11-07T17:27:22.581Z",
-          "weekEnd": "2026-11-14T17:27:22.581Z",
+          "weekStart": "2026-11-07T23:31:31.811Z",
+          "weekEnd": "2026-11-14T23:31:31.811Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -904,8 +904,8 @@
         },
         {
           "label": "Nov 14–Nov 21",
-          "weekStart": "2026-11-14T17:27:22.581Z",
-          "weekEnd": "2026-11-21T17:27:22.581Z",
+          "weekStart": "2026-11-14T23:31:31.811Z",
+          "weekEnd": "2026-11-21T23:31:31.811Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -917,8 +917,8 @@
         },
         {
           "label": "Nov 21–Nov 28",
-          "weekStart": "2026-11-21T17:27:22.581Z",
-          "weekEnd": "2026-11-28T17:27:22.581Z",
+          "weekStart": "2026-11-21T23:31:31.811Z",
+          "weekEnd": "2026-11-28T23:31:31.811Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -936,10 +936,6 @@
       "focusIntegrityActiveEpics": 0,
       "focusIntegrityTotalEpics": 0,
       "focusIntegrityHistory": [
-        {
-          "recordedAt": "2026-10-03T20:55:07.878Z",
-          "activeEpics": 0
-        },
         {
           "recordedAt": "2026-10-03T23:42:29.508Z",
           "activeEpics": 0
@@ -1687,6 +1683,10 @@
         {
           "recordedAt": "2026-11-28T17:27:23.441Z",
           "activeEpics": 0
+        },
+        {
+          "recordedAt": "2026-11-28T23:31:32.738Z",
+          "activeEpics": 0
         }
       ],
       "focusIntegrityWeekly": [
@@ -1753,8 +1753,8 @@
       "weekly": [
         {
           "label": "Oct 3–Oct 10",
-          "weekStart": "2026-10-03T17:27:23.441Z",
-          "weekEnd": "2026-10-10T17:27:23.441Z",
+          "weekStart": "2026-10-03T23:31:32.738Z",
+          "weekEnd": "2026-10-10T23:31:32.738Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -1766,8 +1766,8 @@
         },
         {
           "label": "Oct 10–Oct 17",
-          "weekStart": "2026-10-10T17:27:23.441Z",
-          "weekEnd": "2026-10-17T17:27:23.441Z",
+          "weekStart": "2026-10-10T23:31:32.738Z",
+          "weekEnd": "2026-10-17T23:31:32.738Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -1779,8 +1779,8 @@
         },
         {
           "label": "Oct 17–Oct 24",
-          "weekStart": "2026-10-17T17:27:23.441Z",
-          "weekEnd": "2026-10-24T17:27:23.441Z",
+          "weekStart": "2026-10-17T23:31:32.738Z",
+          "weekEnd": "2026-10-24T23:31:32.738Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -1792,8 +1792,8 @@
         },
         {
           "label": "Oct 24–Oct 31",
-          "weekStart": "2026-10-24T17:27:23.441Z",
-          "weekEnd": "2026-10-31T17:27:23.441Z",
+          "weekStart": "2026-10-24T23:31:32.738Z",
+          "weekEnd": "2026-10-31T23:31:32.738Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -1805,8 +1805,8 @@
         },
         {
           "label": "Oct 31–Nov 7",
-          "weekStart": "2026-10-31T17:27:23.441Z",
-          "weekEnd": "2026-11-07T17:27:23.441Z",
+          "weekStart": "2026-10-31T23:31:32.738Z",
+          "weekEnd": "2026-11-07T23:31:32.738Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -1818,8 +1818,8 @@
         },
         {
           "label": "Nov 7–Nov 14",
-          "weekStart": "2026-11-07T17:27:23.441Z",
-          "weekEnd": "2026-11-14T17:27:23.441Z",
+          "weekStart": "2026-11-07T23:31:32.738Z",
+          "weekEnd": "2026-11-14T23:31:32.738Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -1831,8 +1831,8 @@
         },
         {
           "label": "Nov 14–Nov 21",
-          "weekStart": "2026-11-14T17:27:23.441Z",
-          "weekEnd": "2026-11-21T17:27:23.441Z",
+          "weekStart": "2026-11-14T23:31:32.738Z",
+          "weekEnd": "2026-11-21T23:31:32.738Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -1844,8 +1844,8 @@
         },
         {
           "label": "Nov 21–Nov 28",
-          "weekStart": "2026-11-21T17:27:23.441Z",
-          "weekEnd": "2026-11-28T17:27:23.441Z",
+          "weekStart": "2026-11-21T23:31:32.738Z",
+          "weekEnd": "2026-11-28T23:31:32.738Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -1863,10 +1863,6 @@
       "focusIntegrityActiveEpics": 0,
       "focusIntegrityTotalEpics": 0,
       "focusIntegrityHistory": [
-        {
-          "recordedAt": "2026-10-03T20:55:09.009Z",
-          "activeEpics": 0
-        },
         {
           "recordedAt": "2026-10-03T23:42:30.312Z",
           "activeEpics": 0
@@ -2614,6 +2610,10 @@
         {
           "recordedAt": "2026-11-28T17:27:24.487Z",
           "activeEpics": 0
+        },
+        {
+          "recordedAt": "2026-11-28T23:31:33.983Z",
+          "activeEpics": 0
         }
       ],
       "focusIntegrityWeekly": [
@@ -2680,8 +2680,8 @@
       "weekly": [
         {
           "label": "Oct 3–Oct 10",
-          "weekStart": "2026-10-03T17:27:24.487Z",
-          "weekEnd": "2026-10-10T17:27:24.487Z",
+          "weekStart": "2026-10-03T23:31:33.983Z",
+          "weekEnd": "2026-10-10T23:31:33.983Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -2693,8 +2693,8 @@
         },
         {
           "label": "Oct 10–Oct 17",
-          "weekStart": "2026-10-10T17:27:24.487Z",
-          "weekEnd": "2026-10-17T17:27:24.487Z",
+          "weekStart": "2026-10-10T23:31:33.983Z",
+          "weekEnd": "2026-10-17T23:31:33.983Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -2706,8 +2706,8 @@
         },
         {
           "label": "Oct 17–Oct 24",
-          "weekStart": "2026-10-17T17:27:24.487Z",
-          "weekEnd": "2026-10-24T17:27:24.487Z",
+          "weekStart": "2026-10-17T23:31:33.983Z",
+          "weekEnd": "2026-10-24T23:31:33.983Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -2719,8 +2719,8 @@
         },
         {
           "label": "Oct 24–Oct 31",
-          "weekStart": "2026-10-24T17:27:24.487Z",
-          "weekEnd": "2026-10-31T17:27:24.487Z",
+          "weekStart": "2026-10-24T23:31:33.983Z",
+          "weekEnd": "2026-10-31T23:31:33.983Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -2732,8 +2732,8 @@
         },
         {
           "label": "Oct 31–Nov 7",
-          "weekStart": "2026-10-31T17:27:24.487Z",
-          "weekEnd": "2026-11-07T17:27:24.487Z",
+          "weekStart": "2026-10-31T23:31:33.983Z",
+          "weekEnd": "2026-11-07T23:31:33.983Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -2745,8 +2745,8 @@
         },
         {
           "label": "Nov 7–Nov 14",
-          "weekStart": "2026-11-07T17:27:24.487Z",
-          "weekEnd": "2026-11-14T17:27:24.487Z",
+          "weekStart": "2026-11-07T23:31:33.983Z",
+          "weekEnd": "2026-11-14T23:31:33.983Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -2758,8 +2758,8 @@
         },
         {
           "label": "Nov 14–Nov 21",
-          "weekStart": "2026-11-14T17:27:24.487Z",
-          "weekEnd": "2026-11-21T17:27:24.487Z",
+          "weekStart": "2026-11-14T23:31:33.983Z",
+          "weekEnd": "2026-11-21T23:31:33.983Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -2771,8 +2771,8 @@
         },
         {
           "label": "Nov 21–Nov 28",
-          "weekStart": "2026-11-21T17:27:24.487Z",
-          "weekEnd": "2026-11-28T17:27:24.487Z",
+          "weekStart": "2026-11-21T23:31:33.983Z",
+          "weekEnd": "2026-11-28T23:31:33.983Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -2790,10 +2790,6 @@
       "focusIntegrityActiveEpics": 0,
       "focusIntegrityTotalEpics": 0,
       "focusIntegrityHistory": [
-        {
-          "recordedAt": "2026-10-03T20:55:10.235Z",
-          "activeEpics": 0
-        },
         {
           "recordedAt": "2026-10-03T23:42:30.989Z",
           "activeEpics": 0
@@ -3541,6 +3537,10 @@
         {
           "recordedAt": "2026-11-28T17:27:25.429Z",
           "activeEpics": 0
+        },
+        {
+          "recordedAt": "2026-11-28T23:31:35.197Z",
+          "activeEpics": 0
         }
       ],
       "focusIntegrityWeekly": [
@@ -3607,8 +3607,8 @@
       "weekly": [
         {
           "label": "Oct 3–Oct 10",
-          "weekStart": "2026-10-03T17:27:25.429Z",
-          "weekEnd": "2026-10-10T17:27:25.429Z",
+          "weekStart": "2026-10-03T23:31:35.197Z",
+          "weekEnd": "2026-10-10T23:31:35.197Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -3620,8 +3620,8 @@
         },
         {
           "label": "Oct 10–Oct 17",
-          "weekStart": "2026-10-10T17:27:25.429Z",
-          "weekEnd": "2026-10-17T17:27:25.429Z",
+          "weekStart": "2026-10-10T23:31:35.197Z",
+          "weekEnd": "2026-10-17T23:31:35.197Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -3633,8 +3633,8 @@
         },
         {
           "label": "Oct 17–Oct 24",
-          "weekStart": "2026-10-17T17:27:25.429Z",
-          "weekEnd": "2026-10-24T17:27:25.429Z",
+          "weekStart": "2026-10-17T23:31:35.197Z",
+          "weekEnd": "2026-10-24T23:31:35.197Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -3646,8 +3646,8 @@
         },
         {
           "label": "Oct 24–Oct 31",
-          "weekStart": "2026-10-24T17:27:25.429Z",
-          "weekEnd": "2026-10-31T17:27:25.429Z",
+          "weekStart": "2026-10-24T23:31:35.197Z",
+          "weekEnd": "2026-10-31T23:31:35.197Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -3659,8 +3659,8 @@
         },
         {
           "label": "Oct 31–Nov 7",
-          "weekStart": "2026-10-31T17:27:25.429Z",
-          "weekEnd": "2026-11-07T17:27:25.429Z",
+          "weekStart": "2026-10-31T23:31:35.197Z",
+          "weekEnd": "2026-11-07T23:31:35.197Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -3672,8 +3672,8 @@
         },
         {
           "label": "Nov 7–Nov 14",
-          "weekStart": "2026-11-07T17:27:25.429Z",
-          "weekEnd": "2026-11-14T17:27:25.429Z",
+          "weekStart": "2026-11-07T23:31:35.197Z",
+          "weekEnd": "2026-11-14T23:31:35.197Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -3685,8 +3685,8 @@
         },
         {
           "label": "Nov 14–Nov 21",
-          "weekStart": "2026-11-14T17:27:25.429Z",
-          "weekEnd": "2026-11-21T17:27:25.429Z",
+          "weekStart": "2026-11-14T23:31:35.197Z",
+          "weekEnd": "2026-11-21T23:31:35.197Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -3698,8 +3698,8 @@
         },
         {
           "label": "Nov 21–Nov 28",
-          "weekStart": "2026-11-21T17:27:25.429Z",
-          "weekEnd": "2026-11-28T17:27:25.429Z",
+          "weekStart": "2026-11-21T23:31:35.197Z",
+          "weekEnd": "2026-11-28T23:31:35.197Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -3717,10 +3717,6 @@
       "focusIntegrityActiveEpics": 0,
       "focusIntegrityTotalEpics": 0,
       "focusIntegrityHistory": [
-        {
-          "recordedAt": "2026-10-03T20:55:11.407Z",
-          "activeEpics": 0
-        },
         {
           "recordedAt": "2026-10-03T23:42:31.781Z",
           "activeEpics": 0
@@ -4468,6 +4464,10 @@
         {
           "recordedAt": "2026-11-28T17:27:26.196Z",
           "activeEpics": 0
+        },
+        {
+          "recordedAt": "2026-11-28T23:31:36.036Z",
+          "activeEpics": 0
         }
       ],
       "focusIntegrityWeekly": [
@@ -4534,8 +4534,8 @@
       "weekly": [
         {
           "label": "Oct 3–Oct 10",
-          "weekStart": "2026-10-03T17:27:26.196Z",
-          "weekEnd": "2026-10-10T17:27:26.196Z",
+          "weekStart": "2026-10-03T23:31:36.036Z",
+          "weekEnd": "2026-10-10T23:31:36.036Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -4547,8 +4547,8 @@
         },
         {
           "label": "Oct 10–Oct 17",
-          "weekStart": "2026-10-10T17:27:26.196Z",
-          "weekEnd": "2026-10-17T17:27:26.196Z",
+          "weekStart": "2026-10-10T23:31:36.036Z",
+          "weekEnd": "2026-10-17T23:31:36.036Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -4560,8 +4560,8 @@
         },
         {
           "label": "Oct 17–Oct 24",
-          "weekStart": "2026-10-17T17:27:26.196Z",
-          "weekEnd": "2026-10-24T17:27:26.196Z",
+          "weekStart": "2026-10-17T23:31:36.036Z",
+          "weekEnd": "2026-10-24T23:31:36.036Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -4573,8 +4573,8 @@
         },
         {
           "label": "Oct 24–Oct 31",
-          "weekStart": "2026-10-24T17:27:26.196Z",
-          "weekEnd": "2026-10-31T17:27:26.196Z",
+          "weekStart": "2026-10-24T23:31:36.036Z",
+          "weekEnd": "2026-10-31T23:31:36.036Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -4586,8 +4586,8 @@
         },
         {
           "label": "Oct 31–Nov 7",
-          "weekStart": "2026-10-31T17:27:26.196Z",
-          "weekEnd": "2026-11-07T17:27:26.196Z",
+          "weekStart": "2026-10-31T23:31:36.036Z",
+          "weekEnd": "2026-11-07T23:31:36.036Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -4599,8 +4599,8 @@
         },
         {
           "label": "Nov 7–Nov 14",
-          "weekStart": "2026-11-07T17:27:26.196Z",
-          "weekEnd": "2026-11-14T17:27:26.196Z",
+          "weekStart": "2026-11-07T23:31:36.036Z",
+          "weekEnd": "2026-11-14T23:31:36.036Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -4612,8 +4612,8 @@
         },
         {
           "label": "Nov 14–Nov 21",
-          "weekStart": "2026-11-14T17:27:26.196Z",
-          "weekEnd": "2026-11-21T17:27:26.196Z",
+          "weekStart": "2026-11-14T23:31:36.036Z",
+          "weekEnd": "2026-11-21T23:31:36.036Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -4625,8 +4625,8 @@
         },
         {
           "label": "Nov 21–Nov 28",
-          "weekStart": "2026-11-21T17:27:26.196Z",
-          "weekEnd": "2026-11-28T17:27:26.196Z",
+          "weekStart": "2026-11-21T23:31:36.036Z",
+          "weekEnd": "2026-11-28T23:31:36.036Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -4644,10 +4644,6 @@
       "focusIntegrityActiveEpics": 0,
       "focusIntegrityTotalEpics": 0,
       "focusIntegrityHistory": [
-        {
-          "recordedAt": "2026-10-03T20:55:12.104Z",
-          "activeEpics": 0
-        },
         {
           "recordedAt": "2026-10-03T23:42:32.332Z",
           "activeEpics": 0
@@ -5395,6 +5391,10 @@
         {
           "recordedAt": "2026-11-28T17:27:27.048Z",
           "activeEpics": 0
+        },
+        {
+          "recordedAt": "2026-11-28T23:31:37.510Z",
+          "activeEpics": 0
         }
       ],
       "focusIntegrityWeekly": [
@@ -5461,8 +5461,8 @@
       "weekly": [
         {
           "label": "Oct 3–Oct 10",
-          "weekStart": "2026-10-03T17:27:27.048Z",
-          "weekEnd": "2026-10-10T17:27:27.048Z",
+          "weekStart": "2026-10-03T23:31:37.510Z",
+          "weekEnd": "2026-10-10T23:31:37.510Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -5474,8 +5474,8 @@
         },
         {
           "label": "Oct 10–Oct 17",
-          "weekStart": "2026-10-10T17:27:27.048Z",
-          "weekEnd": "2026-10-17T17:27:27.048Z",
+          "weekStart": "2026-10-10T23:31:37.510Z",
+          "weekEnd": "2026-10-17T23:31:37.510Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -5487,8 +5487,8 @@
         },
         {
           "label": "Oct 17–Oct 24",
-          "weekStart": "2026-10-17T17:27:27.048Z",
-          "weekEnd": "2026-10-24T17:27:27.048Z",
+          "weekStart": "2026-10-17T23:31:37.510Z",
+          "weekEnd": "2026-10-24T23:31:37.510Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -5500,8 +5500,8 @@
         },
         {
           "label": "Oct 24–Oct 31",
-          "weekStart": "2026-10-24T17:27:27.048Z",
-          "weekEnd": "2026-10-31T17:27:27.048Z",
+          "weekStart": "2026-10-24T23:31:37.510Z",
+          "weekEnd": "2026-10-31T23:31:37.510Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -5513,8 +5513,8 @@
         },
         {
           "label": "Oct 31–Nov 7",
-          "weekStart": "2026-10-31T17:27:27.048Z",
-          "weekEnd": "2026-11-07T17:27:27.048Z",
+          "weekStart": "2026-10-31T23:31:37.510Z",
+          "weekEnd": "2026-11-07T23:31:37.510Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -5526,8 +5526,8 @@
         },
         {
           "label": "Nov 7–Nov 14",
-          "weekStart": "2026-11-07T17:27:27.048Z",
-          "weekEnd": "2026-11-14T17:27:27.048Z",
+          "weekStart": "2026-11-07T23:31:37.510Z",
+          "weekEnd": "2026-11-14T23:31:37.510Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -5539,8 +5539,8 @@
         },
         {
           "label": "Nov 14–Nov 21",
-          "weekStart": "2026-11-14T17:27:27.048Z",
-          "weekEnd": "2026-11-21T17:27:27.048Z",
+          "weekStart": "2026-11-14T23:31:37.510Z",
+          "weekEnd": "2026-11-21T23:31:37.510Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -5552,8 +5552,8 @@
         },
         {
           "label": "Nov 21–Nov 28",
-          "weekStart": "2026-11-21T17:27:27.048Z",
-          "weekEnd": "2026-11-28T17:27:27.048Z",
+          "weekStart": "2026-11-21T23:31:37.510Z",
+          "weekEnd": "2026-11-28T23:31:37.510Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -5571,10 +5571,6 @@
       "focusIntegrityActiveEpics": 0,
       "focusIntegrityTotalEpics": 0,
       "focusIntegrityHistory": [
-        {
-          "recordedAt": "2026-10-03T20:55:12.938Z",
-          "activeEpics": 0
-        },
         {
           "recordedAt": "2026-10-03T23:42:32.899Z",
           "activeEpics": 0
@@ -6322,6 +6318,10 @@
         {
           "recordedAt": "2026-11-28T17:27:27.934Z",
           "activeEpics": 0
+        },
+        {
+          "recordedAt": "2026-11-28T23:31:38.593Z",
+          "activeEpics": 0
         }
       ],
       "focusIntegrityWeekly": [
@@ -6388,8 +6388,8 @@
       "weekly": [
         {
           "label": "Oct 3–Oct 10",
-          "weekStart": "2026-10-03T17:27:27.934Z",
-          "weekEnd": "2026-10-10T17:27:27.934Z",
+          "weekStart": "2026-10-03T23:31:38.593Z",
+          "weekEnd": "2026-10-10T23:31:38.593Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -6401,8 +6401,8 @@
         },
         {
           "label": "Oct 10–Oct 17",
-          "weekStart": "2026-10-10T17:27:27.934Z",
-          "weekEnd": "2026-10-17T17:27:27.934Z",
+          "weekStart": "2026-10-10T23:31:38.593Z",
+          "weekEnd": "2026-10-17T23:31:38.593Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -6414,8 +6414,8 @@
         },
         {
           "label": "Oct 17–Oct 24",
-          "weekStart": "2026-10-17T17:27:27.934Z",
-          "weekEnd": "2026-10-24T17:27:27.934Z",
+          "weekStart": "2026-10-17T23:31:38.593Z",
+          "weekEnd": "2026-10-24T23:31:38.593Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -6427,8 +6427,8 @@
         },
         {
           "label": "Oct 24–Oct 31",
-          "weekStart": "2026-10-24T17:27:27.934Z",
-          "weekEnd": "2026-10-31T17:27:27.934Z",
+          "weekStart": "2026-10-24T23:31:38.593Z",
+          "weekEnd": "2026-10-31T23:31:38.593Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -6440,8 +6440,8 @@
         },
         {
           "label": "Oct 31–Nov 7",
-          "weekStart": "2026-10-31T17:27:27.934Z",
-          "weekEnd": "2026-11-07T17:27:27.934Z",
+          "weekStart": "2026-10-31T23:31:38.593Z",
+          "weekEnd": "2026-11-07T23:31:38.593Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -6453,8 +6453,8 @@
         },
         {
           "label": "Nov 7–Nov 14",
-          "weekStart": "2026-11-07T17:27:27.934Z",
-          "weekEnd": "2026-11-14T17:27:27.934Z",
+          "weekStart": "2026-11-07T23:31:38.593Z",
+          "weekEnd": "2026-11-14T23:31:38.593Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -6466,8 +6466,8 @@
         },
         {
           "label": "Nov 14–Nov 21",
-          "weekStart": "2026-11-14T17:27:27.934Z",
-          "weekEnd": "2026-11-21T17:27:27.934Z",
+          "weekStart": "2026-11-14T23:31:38.593Z",
+          "weekEnd": "2026-11-21T23:31:38.593Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -6479,8 +6479,8 @@
         },
         {
           "label": "Nov 21–Nov 28",
-          "weekStart": "2026-11-21T17:27:27.934Z",
-          "weekEnd": "2026-11-28T17:27:27.934Z",
+          "weekStart": "2026-11-21T23:31:38.593Z",
+          "weekEnd": "2026-11-28T23:31:38.593Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -6498,10 +6498,6 @@
       "focusIntegrityActiveEpics": 0,
       "focusIntegrityTotalEpics": 0,
       "focusIntegrityHistory": [
-        {
-          "recordedAt": "2026-10-03T20:55:14.279Z",
-          "activeEpics": 0
-        },
         {
           "recordedAt": "2026-10-03T23:42:33.566Z",
           "activeEpics": 0
@@ -7249,6 +7245,10 @@
         {
           "recordedAt": "2026-11-28T17:27:28.783Z",
           "activeEpics": 0
+        },
+        {
+          "recordedAt": "2026-11-28T23:31:39.373Z",
+          "activeEpics": 0
         }
       ],
       "focusIntegrityWeekly": [
@@ -7315,8 +7315,8 @@
       "weekly": [
         {
           "label": "Oct 3–Oct 10",
-          "weekStart": "2026-10-03T17:27:28.783Z",
-          "weekEnd": "2026-10-10T17:27:28.783Z",
+          "weekStart": "2026-10-03T23:31:39.373Z",
+          "weekEnd": "2026-10-10T23:31:39.373Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -7328,8 +7328,8 @@
         },
         {
           "label": "Oct 10–Oct 17",
-          "weekStart": "2026-10-10T17:27:28.783Z",
-          "weekEnd": "2026-10-17T17:27:28.783Z",
+          "weekStart": "2026-10-10T23:31:39.373Z",
+          "weekEnd": "2026-10-17T23:31:39.373Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -7341,8 +7341,8 @@
         },
         {
           "label": "Oct 17–Oct 24",
-          "weekStart": "2026-10-17T17:27:28.783Z",
-          "weekEnd": "2026-10-24T17:27:28.783Z",
+          "weekStart": "2026-10-17T23:31:39.373Z",
+          "weekEnd": "2026-10-24T23:31:39.373Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -7354,8 +7354,8 @@
         },
         {
           "label": "Oct 24–Oct 31",
-          "weekStart": "2026-10-24T17:27:28.783Z",
-          "weekEnd": "2026-10-31T17:27:28.783Z",
+          "weekStart": "2026-10-24T23:31:39.373Z",
+          "weekEnd": "2026-10-31T23:31:39.373Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -7367,8 +7367,8 @@
         },
         {
           "label": "Oct 31–Nov 7",
-          "weekStart": "2026-10-31T17:27:28.783Z",
-          "weekEnd": "2026-11-07T17:27:28.783Z",
+          "weekStart": "2026-10-31T23:31:39.373Z",
+          "weekEnd": "2026-11-07T23:31:39.373Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -7380,8 +7380,8 @@
         },
         {
           "label": "Nov 7–Nov 14",
-          "weekStart": "2026-11-07T17:27:28.783Z",
-          "weekEnd": "2026-11-14T17:27:28.783Z",
+          "weekStart": "2026-11-07T23:31:39.373Z",
+          "weekEnd": "2026-11-14T23:31:39.373Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -7393,8 +7393,8 @@
         },
         {
           "label": "Nov 14–Nov 21",
-          "weekStart": "2026-11-14T17:27:28.783Z",
-          "weekEnd": "2026-11-21T17:27:28.783Z",
+          "weekStart": "2026-11-14T23:31:39.373Z",
+          "weekEnd": "2026-11-21T23:31:39.373Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -7406,8 +7406,8 @@
         },
         {
           "label": "Nov 21–Nov 28",
-          "weekStart": "2026-11-21T17:27:28.783Z",
-          "weekEnd": "2026-11-28T17:27:28.783Z",
+          "weekStart": "2026-11-21T23:31:39.373Z",
+          "weekEnd": "2026-11-28T23:31:39.373Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
